@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#121820" android:gravity="center" android:orientation="vertical" android:padding="32dp">
+    
+    <TextView android:text="🎱 Pool Linha" android:textSize="32sp" 
+        android:textColor="#00D4FF" android:layout_marginBottom="20dp"/>
+    
+    <TextView android:text="1º toque: Bola branca\n2º toque: Bola alvo\nToque de novo para limpar"
+        android:textColor="#B0C4D0" android:gravity="center" android:textSize="16sp" android:layout_marginBottom="40dp"/>
+    
+    <Button android:id="@+id/btn_start" android:text="▶️ ATIVAR LINHA"
+        android:layout_width="match_parent" android:layout_height="65dp"
+        android:background="#0088CC" android:textColor="#FFFFFF" android:textSize="18sp"/>
+</LinearLayout>

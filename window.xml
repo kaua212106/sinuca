@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="200dp" android:layout_height="200dp">
+    
+    <com.poolaim.DrawView android:id="@+id/draw_area"
+        android:layout_width="match_parent" android:layout_height="match_parent"/>
+    
+    <Button android:id="@+id/btn_hide" android:text="✕"
+        android:layout_gravity="top|right" android:layout_width="32dp" android:layout_height="32dp"
+        android:background="#CC000000" android:textColor="#FFFFFF" android:textSize="12sp"/>
+</FrameLayout>
